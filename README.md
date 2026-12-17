@@ -46,3 +46,29 @@ Petition -> embedding -> classifier + urgency rules -> duplicate search -> resul
 - Libraries: scikit-learn, pandas, numpy, Streamlit
 - AI assistant: Claude (Anthropic) helped write code and plan the project.
 - Everything was built during the event.
+## Architecture
+
+```
+Citizen petition (English / Tamil / Tanglish)
+        |
+        v
+Multilingual embedding (MiniLM-L12-v2)
+        |
+   +----+-----------------+
+   |                      |
+   v                      v
+Department classifier   Urgency: keyword rules first,
+(logistic regression)   then logistic regression
+   |                      |
+   +----------+-----------+
+              |
+              v
+   Duplicate search (cosine similarity >= 0.75)
+              |
+              v
+   Result card: department, urgency + reason,
+   summary, similar petitions, needs-review flag
+              |
+              v
+        Streamlit clerk dashboard
+```
