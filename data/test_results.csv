@@ -1,0 +1,91 @@
+id,text,department,urgency,language,pred_dept,pred_urg
+X000,"Chromepet pakkam tap thanni aingama smell adikkudhu pls. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",water,high,tg,water,high
+X001,"bro Perungudi la street light eriala, check pannunga. idhu moonu naalaa nadakkudhu.",electricity,medium,tg,electricity,medium
+X002,"உதவி செய்யுங்கள், அடிக்கடி மின்வெட்டு ஏற்படுகிறது (வேளச்சேரி). இது மூன்று நாட்களாக தொடர்கிறது.",electricity,medium,ta,electricity,medium
+X003,Adyar pakkam theruvula sakkadai ongi odudhu pls. idhu moonu naalaa nadakkudhu.,sanitation,medium,tg,sanitation,medium
+X004,"bro Velachery la theruvula sakkaai ongi odudhu, check pannunga. idhu moonu naalaa nadakkudhu.",sanitation,medium,tg,water,medium
+X005,Adyar: the street light is not working!! Children and elders are afected. Please act immediately.,electricity,high,en,electricity,high
+X006,"உதவி செய்யுங்கள், இரவில் குடிகாரர்கள் தொல்லை கொடுக்கின்றனர் (அண்ணா நகர்). இது மூன்று நாட்களாக தொடர்கிறது.",police,medium,ta,police,medium
+X007,"அண்ணா நகர் ல கொசு பெருக்கத்தால் காய்ச்சல் பரவுகிறது, கவனிங்க. வசதிப்படி கவனிக்கவும்.",health,low,ta,health,low
+X008,"தாம்பரம் ல வாகனங்கள் சட்டவிரோதமாக நிறுத்தப்பட்டு தெருவை அடைக்கின்றன, கவனிங்க. இது மூன்று நாட்களாக தொடர்கிறது.",police,medium,ta,police,medium
+X009,"Tambaram pakkam road la open manhole irukku, vandi ku aabathu pls. kuzhandhaigal, periyavanga paadhikkapadraanga. udane acton edunga.",roads,high,tg,roads,high
+X010,"bro Tambaram la street light eriyala, check pannunga. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",electricity,high,tg,electricity,high
+X011,Tambaram: the street light is not working!! Kindly look into this when posible.,electricity,low,en,electricity,low
+X012,Tambaram: there is a big pothole on the main road!! Kindly look into this when possible.,roads,low,en,roads,low
+X013,"பெருங்குடி ல ஆரம்ப சுகாதார நிலையத்தில் மருத்துவர் இல்லை, கவனிங்க. இது மூன்று நாட்களாக தொடர்கிறது.",health,medium,ta,health,medium
+X014,"Velachery pakkam kosu athigam, kaichal paravudhu pls. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",health,high,tg,police,high
+X015,"bro Adyar la oru vaaramaa kuppai edukkala, check pannunga. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",sanitation,high,tg,sanitation,high
+X016,"தாம்பரம் ல கவலைக்கிடமான நோயாளிக்கு ஆம்புலன்ஸ் வரவில்லை, கவனிங்க. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",health,high,ta,health,high
+X017,"hi, an electric wire is hanging from the pole near Porur pls help. Children and elders are affected. Pease act immediately.",electricity,high,en,electricity,high
+X018,"Perungudi pakkam kambathula irundhu wire thongudhu pls. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",electricity,high,tg,electricity,high
+X019,"உதவி செய்யுங்கள், குடிநீர் விநியோகம் இல்லை (பெருங்குடி). இது மூன்று நாட்களாக தொடர்கிறது.",water,medium,ta,water,medium
+X020,"hi, dead animals are lying on the road and spreading a smell near Adyar pls help. Children and elders are affected. Please act immediately.",sanitation,high,en,sanitation,high
+X021,"தாம்பரம் ல வாகனங்கள் சட்டவிரோதமாக நிறுத்தப்பட்டு தெருவை அடைக்கின்றன, கவனிங்க. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",police,high,ta,police,high
+X022,Tambaram: dead animals are lying on the road and spreading a smell!! Childrn and elders are affected. Please act immediately.,sanitation,high,en,sanitation,high
+X023,"bro Velachery la mazhaikku apram road romba mosama irukku, check pannunga. idhu monu naalaa nadakkudhu.",roads,medium,tg,roads,medium
+X024,"வேளச்சேரி ல சாலையில் திறந்த மேன்ஹோல் வாகனங்களுக்கு ஆபத்தாக உள்ளது, கவனிங்க. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",roads,high,ta,roads,high
+X025,"hi, the ambulance did not arrive for a critical patient near Adyar pls help. Children and elders are affected. Please act immediately.",health,high,en,health,high
+X026,"hi, there is no drinking water supply near Chromepet pls help. Kindly look into this when possible.",water,low,en,water,low
+X027,Chromepet: dead animals are lying on the road and spreading a smell!! This has been going on for three days.,sanitation,medium,en,sanitation,medium
+X028,"வேளச்சேரி ல இரவில் குடிகாரர்கள் தொல்லை கொடுக்கின்றனர், கவனிங்க. இது மூன்று நாட்களாக தொடர்கிறது.",police,medium,ta,police,medium
+X029,"பெருங்குடி ல மழைக்குப் பிறகு சாலை மிகவும் சேதமடைந்துள்ளது, கவனிங்க. இது மூன்று நாட்களாக தொடர்கிறது.",roads,medium,ta,roads,medium
+X030,Adyar: an electric wire is hanging from the pole!! Children and elders are affected. Please act immediately.,electricity,high,en,electricity,high
+X031,"bro Velachery la mazaikku apram road romba mosama irukku, check pannunga. time irukkum bodhu paarunga.",roads,low,tg,roads,low
+X032,Anna Nagar: garbage has not been collected for a week!! Children and elders are affected. Please act immediately.,sanitation,high,en,sanitation,high
+X033,Adyar: mosquito breeing is causing fever cases!! Children and elders are affected. Please act immediately.,health,high,en,health,high
+X034,"Perungudi pakkam kosu athigam, kaichal paravudhu pls. idhu moonu naala nadakkudhu.",health,medium,tg,health,medium
+X035,Anna Nagar pakkam main road la periya pallam irukku pls. idhu moonu naalaa nadakudhu.,roads,medium,tg,police,medium
+X036,Tambaram: there is no doctor at the primary health centre!! This has been going on for three days.,health,medium,en,health,medium
+X037,"hi, the drainage is overflowing on the street near Anna Nagar pls hlp. This has been going on for three days.",sanitation,medium,en,sanitation,medium
+X038,"Chromepet pakkm setha vilangu road la kedakku, smell adikkudhu pls. time irukkum bodhu paarunga.",sanitation,low,tg,sanitation,low
+X039,Tambaram pakkam street light eriyala pls. idhu moonu naalaa nadakkudhu.,electricity,medium,tg,electricity,medium
+X040,"hi, dead animals are lying on the road and spreading a smell near Anna Nagar pls help. Children and elders are affected. Please act immediately.",sanitation,high,en,sanitation,high
+X041,"bro Tambaram la setha vilangu road la kedakku, smell adikkudhu, check pannunga. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",sanitation,high,tg,sanitation,high
+X042,"உதவி செய்யுங்கள், அடிக்கடி மின்வெட்டு ஏற்படுகிறது (குரோம்பேட்டை). வசதிப்படி கவனிக்கவும்.",electricity,low,ta,electricity,low
+X043,"bro Chromepet la serious patient ku ambulance varala, check pannunga. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",health,high,tg,health,high
+X044,"hi, the street light is not working near Chromepet pls help. This has been going on for three days.",electricity,medium,en,electricity,medium
+X045,"Porur pakkam kambathula irundhu wire thongudhu pls. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",electricity,high,tg,electricity,high
+X046,"Tambaram pakkam road la open manhole irukku, vandi ku aabathu pls. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action eunga.",roads,high,tg,roads,high
+X047,Guindy pakkam main road la periya pallam irukku pls. idhu moonu naalaa nadakkudhu.,roads,medium,tg,sanitation,medium
+X048,Perungudi pakkam mazhaikku apram road romba mosama irukku pls. time irukkum bodhu paarunga.,roads,low,tg,sanitation,low
+X049,"bro Perungudi la PHC la doctor ila, check pannunga. idhu moonu naalaa nadakkudhu.",health,medium,tg,health,medium
+X050,"bro Chromepet la kosu athigam, kaichal paravdhu, check pannunga. idhu moonu naalaa nadakkudhu.",health,medium,tg,roads,medium
+X051,"hi, mosquito breeding is causing fever cases near Chromepet pls help. This has been going on for three days.",health,medium,en,health,medium
+X052,"bro Chromepet la theruvula sakkadai ongi odudhu, check pannunga. idhu moonu naalaa nadakkuhu.",sanitation,medium,tg,sanitation,medium
+X053,Anna Nagar: the drainage is overflowing on the street!! This has been going on for three days.,sanitation,medium,en,sanitation,medium
+X054,"bro Chromepet la pipe udanju road la thanni veenaaguthu, check pannunga. time irukkum bodhu paaunga.",water,low,tg,water,low
+X055,"வேளச்சேரி ல கவலைக்கிடமான நோயாளிக்கு ஆம்புலன்ஸ் வரவில்லை, கவனிங்க. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",health,high,ta,health,high
+X056,"Porur pakkam main road la periya pallam irukku pls. kuzhandhaiga, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg,police,high
+X057,Tambaram: garbage has not been collected for a week!! Children and elders are affected. Please act immediately.,sanitation,high,en,sanitation,high
+X058,Adyar: the drainage is overflowing on the street!! This has been going on for three days.,sanitation,medium,en,sanitation,medium
+X059,"Anna Nagar pakkam tap thanni asingama smell adikkudhu pls. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",water,high,tg,water,high
+X060,"உதவி செய்யுங்கள், பிரதான சாலையில் பெரிய குழி உள்ளது (தாம்பரம்). இது மூன்று நாட்களாக தொடர்கிறது.",roads,medium,ta,sanitation,medium
+X061,"உதவி செய்யுங்கள், குடிநீர் விநியோகம் இல்லை (வேளச்சேரி). வசதிப்படி கவனிக்கவும்.",water,low,ta,water,low
+X062,Perungudi pakkam street light eriyala pls. time irukkum bodhu paarunga.,electricity,low,tg,electricity,low
+X063,"hi, the drainage is overflowing on the street near Adyar pls help. Children and elders are affected. Please act immediately.",sanitation,high,en,sanitation,high
+X064,Adyar: drunk men are creating nuisance at night!! Children and elders are affected. Please act immediately.,police,high,en,police,high
+X065,"bro Guindy la main road la periya pallam irukku, check pannunga. time irukkum bodhu paarunga.",roads,low,tg,roads,low
+X066,Tambaram: the pipeline burst and wter is wasting on the road!! Children and elders are affected. Please act immediately.,water,high,en,water,high
+X067,Chromepet: the street light is not working!! This has been going on for thre days.,electricity,medium,en,electricity,medium
+X068,"போரூர் ல குழாய் உடைந்து சாலையில் தண்ணீர் வீணாகிறது, கவனிங்க. வசதிப்படி கவனிக்கவும்.",water,low,ta,water,low
+X069,"bro Tambaram la bus stop pakkathula chain snatching nadakkudhu, check pannunga. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",police,high,tg,police,high
+X070,Chromepet: drunk men are creating nuisance at night!! Kindly look into this when possible.,police,low,en,police,low
+X071,"bro Perungudi la main road la periya pallam irukku, check pannunga. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg,roads,high
+X072,"Porur pakkam kosu athigam, kaichal paravudhu pls. time irukkum bodhu paarunga.",health,low,tg,police,low
+X073,Adyar pakkam PHC la doctor illa pls. idhu moonu naalaa nadakkudhu.,health,medium,tg,health,medium
+X074,Porur pakkam kudineer supply illa pls. time irukkum bodhu paaruga.,water,low,tg,water,low
+X075,"hi, garbage has not been collected for a week near Perungudi pls help. Kindly look into this when possible.",sanitation,low,en,sanitation,low
+X076,"bro Guindy la oru vaaramaa kuppai edukkala, check pannunga. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",sanitation,high,tg,sanitation,high
+X077,"உதவி செய்யுங்கள், கொசு பெருக்கத்தால் காய்ச்சல் பரவுகிறது (அண்ணா நகர்). வசதிப்படி கவனிக்கவும்.",health,low,ta,health,medium
+X078,"hi, there are frequent power cuts near Velachery pls help. Kindly look into this when possible.",electricity,low,en,electricity,low
+X079,"bro Velachery la bus stop pakkathula chain snatching nadakkudhu, check panunga. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",police,high,tg,police,high
+X080,"உதவி செய்யுங்கள், சாலையில் திறந்த மேன்ஹோல் வாகனங்களுக்கு ஆபத்தாக உள்ளது (கிண்டி). குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",roads,high,ta,roads,high
+X081,Tambaram: the drainage is overflowing on the street!! Kindy look into this when possible.,sanitation,low,en,sanitation,low
+X082,Anna Nagar: there is no doctor at the primary health centre!! Children and elders are affected. Please act immediately.,health,high,en,health,high
+X083,"கிண்டி ல வாகனங்கள் சட்டவிரோதமாக நிறுத்தப்பட்டு தெருவை அடைக்கின்றன, கவனிங்க. வசதிப்படி கவனிக்கவும்.",police,low,ta,police,low
+X084,"குரோம்பேட்டை ல மழைக்குப் பிறகு சாலை மிகவும் சேதமடைந்துள்ளது, கவனிங்க. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",roads,high,ta,roads,high
+X085,"hi, chain satching incidents are happening near the bus stop near Guindy pls help. Children and elders are affected. Please act immediately.",police,high,en,police,high
+X086,Anna Nagar pakkam PHC la doctor illa pls. time irukkum bodhu paarunga.,health,low,tg,health,low
+X087,"hi, the drainage is overflowing on the steet near Porur pls help. Kindly look into this when possible.",sanitation,low,en,sanitation,low
+X088,"அடையாறு ல வாகனங்கள் சட்டவிரோதமாக நிறுத்தப்பட்டு தெருவை அடைக்கின்றன, கவனிங்க. வசதிப்படி கவனிக்கவும்.",police,low,ta,police,low
+X089,"bro Guindy la adikkadi current cut aaguthu, check pannunga. kuzhandhaigal, periyavanga paadhikapadraanga. udane action edunga.",electricity,high,tg,electricity,high
