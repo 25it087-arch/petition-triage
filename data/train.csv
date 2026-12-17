@@ -1,0 +1,301 @@
+id,text,department,urgency,language
+T000,"Respected Sir/Madam, chain snatching incidents are happening near the bus stop in Chromepet. Children and elders are affected. Please act immediately.",police,high,en
+T001,Petition: there is a big pothole on the main road at Velachery. Kindly look into this when possible.,roads,low,en
+T002,"Respected Sir/Madam, there is no drinking water supply in Porur. Children and elders are affected. Please act immediately.",water,high,en
+T003,Petition: Porur area la PHC la doctor illa. idhu moonu naalaa nadakkudhu.,health,medium,tg
+T004,Petition: mosquito breeding is causing fever cases at Guindy. Children and elders are affected. Please act immediately.,health,high,en
+T005,"Respected Sir/Madam, there are frequent power cuts in Velachery. This has been going on for three days.",electricity,medium,en
+T006,"மதிப்பிற்குரிய ஐயா, குரோம்பேட்டை பகுதியில் ஒரு வாரமாக குப்பை அள்ளப்படவில்லை. இது மூன்று நாட்களாக தொடர்கிறது.",sanitation,medium,ta
+T007,"Sir/Madam, Guindy la night la kudikaaranga thollai pannraanga. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",police,high,tg
+T008,"Sir/Madam, Porur la kosu athigam, kaichal paravudhu. idhu moonu naalaa nadakkudhu.",health,medium,tg
+T009,"Respected Sir/Madam, the tap water is dirty and smells bad in Velachery. This has been going on for three days.",water,medium,en
+T010,"மதிப்பிற்குரிய ஐயா, அடையாறு பகுதியில் குழாய் உடைந்து சாலையில் தண்ணீர் வீணாகிறது. இது மூன்று நாட்களாக தொடர்கிறது.",water,medium,ta
+T011,"Respected Sir/Madam, the street light is not working in Chromepet. Kindly look into this when possible.",electricity,low,en
+T012,"Respected Sir/Madam, the ambulance did not arrive for a critical patient in Porur. Children and elders are affected. Please act immediately.",health,high,en
+T013,மனு: போரூர் - தெருவில் சாக்கடை நிரம்பி வழிகிறது. வசதிப்படி கவனிக்கவும்.,sanitation,low,ta
+T014,Petition: there is no drinking water supply at Guindy. This has been going on for three days.,water,medium,en
+T015,"Sir/Madam, Adyar la kudineer supply illa. time irukkum bodhu paarunga.",water,low,tg
+T016,"மதிப்பிற்குரிய ஐயா, பெருங்குடி பகுதியில் இரவில் குடிகாரர்கள் தொல்லை கொடுக்கின்றனர். வசதிப்படி கவனிக்கவும்.",police,low,ta
+T017,Petition: there are frequent power cuts at Chromepet. Kindly look into this when possible.,electricity,low,en
+T018,மனு: தாம்பரம் - கொசு பெருக்கத்தால் காய்ச்சல் பரவுகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,health,high,ta
+T019,Petition: there is no drinking water supply at Tambaram. Children and elders are affected. Please act immediately.,water,high,en
+T020,மனு: பெருங்குடி - ஆரம்ப சுகாதார நிலையத்தில் மருத்துவர் இல்லை. இது மூன்று நாட்களாக தொடர்கிறது.,health,medium,ta
+T021,Petition: there is no doctor at the primary health centre at Chromepet. Kindly look into this when possible.,health,low,en
+T022,"மதிப்பிற்குரிய ஐயா, பெருங்குடி பகுதியில் குழாய் உடைந்து சாலையில் தண்ணீர் வீணாகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",water,high,ta
+T023,"மதிப்பிற்குரிய ஐயா, தாம்பரம் பகுதியில் வாகனங்கள் சட்டவிரோதமாக நிறுத்தப்பட்டு தெருவை அடைக்கின்றன. வசதிப்படி கவனிக்கவும்.",police,low,ta
+T024,"Sir/Madam, Porur la night la kudikaaranga thollai pannraanga. time irukkum bodhu paarunga.",police,low,tg
+T025,Petition: Anna Nagar area la adikkadi current cut aaguthu. time irukkum bodhu paarunga.,electricity,low,tg
+T026,"Respected Sir/Madam, garbage has not been collected for a week in Chromepet. This has been going on for three days.",sanitation,medium,en
+T027,"Petition: Velachery area la kudineer supply illa. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",water,high,tg
+T028,"Respected Sir/Madam, the tap water is dirty and smells bad in Perungudi. Children and elders are affected. Please act immediately.",water,high,en
+T029,"Sir/Madam, Porur la kambathula irundhu wire thongudhu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",electricity,high,tg
+T030,மனு: அடையாறு - இரவில் குடிகாரர்கள் தொல்லை கொடுக்கின்றனர். வசதிப்படி கவனிக்கவும்.,police,low,ta
+T031,"Respected Sir/Madam, mosquito breeding is causing fever cases in Porur. Children and elders are affected. Please act immediately.",health,high,en
+T032,"Sir/Madam, Porur la adikkadi current cut aaguthu. time irukkum bodhu paarunga.",electricity,low,tg
+T033,"Respected Sir/Madam, there is no drinking water supply in Velachery. Children and elders are affected. Please act immediately.",water,high,en
+T034,"Petition: Chromepet area la adikkadi current cut aaguthu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",electricity,high,tg
+T035,"Respected Sir/Madam, an open manhole on the road is dangerous for vehicles in Perungudi. Children and elders are affected. Please act immediately.",roads,high,en
+T036,Petition: the drainage is overflowing on the street at Velachery. Children and elders are affected. Please act immediately.,sanitation,high,en
+T037,"மதிப்பிற்குரிய ஐயா, அண்ணா நகர் பகுதியில் தெரு விளக்கு எரியவில்லை. இது மூன்று நாட்களாக தொடர்கிறது.",electricity,medium,ta
+T038,"மதிப்பிற்குரிய ஐயா, போரூர் பகுதியில் குழாய் உடைந்து சாலையில் தண்ணீர் வீணாகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",water,high,ta
+T039,"Sir/Madam, Guindy la road la open manhole irukku, vandi ku aabathu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg
+T040,"Respected Sir/Madam, the street light is not working in Perungudi. Children and elders are affected. Please act immediately.",electricity,high,en
+T041,"Sir/Madam, Velachery la tap thanni asingama smell adikkudhu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",water,high,tg
+T042,Petition: Porur area la mazhaikku apram road romba mosama irukku. idhu moonu naalaa nadakkudhu.,roads,medium,tg
+T043,மனு: கிண்டி - குடிநீர் விநியோகம் இல்லை. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,water,high,ta
+T044,"மதிப்பிற்குரிய ஐயா, பெருங்குடி பகுதியில் தெருவில் சாக்கடை நிரம்பி வழிகிறது. வசதிப்படி கவனிக்கவும்.",sanitation,low,ta
+T045,Petition: the road is badly damaged after the rain at Anna Nagar. Children and elders are affected. Please act immediately.,roads,high,en
+T046,"Sir/Madam, Tambaram la kudineer supply illa. idhu moonu naalaa nadakkudhu.",water,medium,tg
+T047,"Respected Sir/Madam, there is no doctor at the primary health centre in Velachery. Children and elders are affected. Please act immediately.",health,high,en
+T048,"Sir/Madam, Anna Nagar la oru vaaramaa kuppai edukkala. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",sanitation,high,tg
+T049,"Petition: Adyar area la setha vilangu road la kedakku, smell adikkudhu. time irukkum bodhu paarunga.",sanitation,low,tg
+T050,மனு: குரோம்பேட்டை - சாலையில் திறந்த மேன்ஹோல் வாகனங்களுக்கு ஆபத்தாக உள்ளது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,roads,high,ta
+T051,"மதிப்பிற்குரிய ஐயா, அடையாறு பகுதியில் சாலையில் திறந்த மேன்ஹோல் வாகனங்களுக்கு ஆபத்தாக உள்ளது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",roads,high,ta
+T052,"Sir/Madam, Velachery la pipe udanju road la thanni veenaaguthu. time irukkum bodhu paarunga.",water,low,tg
+T053,Petition: Tambaram area la PHC la doctor illa. idhu moonu naalaa nadakkudhu.,health,medium,tg
+T054,மனு: தாம்பரம் - குடிநீர் விநியோகம் இல்லை. இது மூன்று நாட்களாக தொடர்கிறது.,water,medium,ta
+T055,மனு: அண்ணா நகர் - கவலைக்கிடமான நோயாளிக்கு ஆம்புலன்ஸ் வரவில்லை. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,health,high,ta
+T056,"Respected Sir/Madam, chain snatching incidents are happening near the bus stop in Velachery. Children and elders are affected. Please act immediately.",police,high,en
+T057,"Respected Sir/Madam, vehicles are parked illegally and block the street in Chromepet. This has been going on for three days.",police,medium,en
+T058,Petition: drunk men are creating nuisance at night at Chromepet. Kindly look into this when possible.,police,low,en
+T059,Petition: there are frequent power cuts at Guindy. Kindly look into this when possible.,electricity,low,en
+T060,"மதிப்பிற்குரிய ஐயா, குரோம்பேட்டை பகுதியில் குடிநீர் விநியோகம் இல்லை. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",water,high,ta
+T061,"Sir/Madam, Guindy la night la kudikaaranga thollai pannraanga. time irukkum bodhu paarunga.",police,low,tg
+T062,Petition: there is no drinking water supply at Anna Nagar. Kindly look into this when possible.,water,low,en
+T063,"Respected Sir/Madam, the ambulance did not arrive for a critical patient in Tambaram. Children and elders are affected. Please act immediately.",health,high,en
+T064,"Respected Sir/Madam, the street light is not working in Porur. This has been going on for three days.",electricity,medium,en
+T065,"மதிப்பிற்குரிய ஐயா, கிண்டி பகுதியில் பேருந்து நிறுத்தம் அருகே செயின் பறிப்பு சம்பவங்கள் நடக்கின்றன. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",police,high,ta
+T066,"Respected Sir/Madam, there is a big pothole on the main road in Anna Nagar. This has been going on for three days.",roads,medium,en
+T067,மனு: போரூர் - இரவில் குடிகாரர்கள் தொல்லை கொடுக்கின்றனர். வசதிப்படி கவனிக்கவும்.,police,low,ta
+T068,Petition: an open manhole on the road is dangerous for vehicles at Anna Nagar. Children and elders are affected. Please act immediately.,roads,high,en
+T069,"Sir/Madam, Chromepet la main road la periya pallam irukku. idhu moonu naalaa nadakkudhu.",roads,medium,tg
+T070,Petition: there is a big pothole on the main road at Adyar. This has been going on for three days.,roads,medium,en
+T071,மனு: கிண்டி - குழாய் உடைந்து சாலையில் தண்ணீர் வீணாகிறது. வசதிப்படி கவனிக்கவும்.,water,low,ta
+T072,"மதிப்பிற்குரிய ஐயா, குரோம்பேட்டை பகுதியில் குடிநீர் விநியோகம் இல்லை. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",water,high,ta
+T073,மனு: அடையாறு - குழாய் தண்ணீர் அசுத்தமாக துர்நாற்றம் வீசுகிறது. இது மூன்று நாட்களாக தொடர்கிறது.,water,medium,ta
+T074,Petition: the ambulance did not arrive for a critical patient at Porur. Children and elders are affected. Please act immediately.,health,high,en
+T075,மனு: போரூர் - குழாய் தண்ணீர் அசுத்தமாக துர்நாற்றம் வீசுகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,water,high,ta
+T076,"மதிப்பிற்குரிய ஐயா, அடையாறு பகுதியில் ஒரு வாரமாக குப்பை அள்ளப்படவில்லை. வசதிப்படி கவனிக்கவும்.",sanitation,low,ta
+T077,Petition: Guindy area la night la kudikaaranga thollai pannraanga. idhu moonu naalaa nadakkudhu.,police,medium,tg
+T078,"மதிப்பிற்குரிய ஐயா, தாம்பரம் பகுதியில் இறந்த விலங்குகள் சாலையில் கிடந்து துர்நாற்றம் வீசுகிறது. வசதிப்படி கவனிக்கவும்.",sanitation,low,ta
+T079,மனு: தாம்பரம் - இறந்த விலங்குகள் சாலையில் கிடந்து துர்நாற்றம் வீசுகிறது. வசதிப்படி கவனிக்கவும்.,sanitation,low,ta
+T080,"Respected Sir/Madam, dead animals are lying on the road and spreading a smell in Chromepet. This has been going on for three days.",sanitation,medium,en
+T081,"Petition: Adyar area la setha vilangu road la kedakku, smell adikkudhu. time irukkum bodhu paarunga.",sanitation,low,tg
+T082,"Respected Sir/Madam, the drainage is overflowing on the street in Perungudi. Kindly look into this when possible.",sanitation,low,en
+T083,"மதிப்பிற்குரிய ஐயா, அடையாறு பகுதியில் பேருந்து நிறுத்தம் அருகே செயின் பறிப்பு சம்பவங்கள் நடக்கின்றன. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",police,high,ta
+T084,"மதிப்பிற்குரிய ஐயா, போரூர் பகுதியில் சாலையில் திறந்த மேன்ஹோல் வாகனங்களுக்கு ஆபத்தாக உள்ளது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",roads,high,ta
+T085,Petition: there is no drinking water supply at Velachery. This has been going on for three days.,water,medium,en
+T086,"Petition: Guindy area la setha vilangu road la kedakku, smell adikkudhu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",sanitation,high,tg
+T087,"Respected Sir/Madam, garbage has not been collected for a week in Anna Nagar. Kindly look into this when possible.",sanitation,low,en
+T088,"Respected Sir/Madam, garbage has not been collected for a week in Perungudi. Kindly look into this when possible.",sanitation,low,en
+T089,Petition: there is no doctor at the primary health centre at Tambaram. This has been going on for three days.,health,medium,en
+T090,Petition: Adyar area la vandi illegal ah park panni street block aagudhu. time irukkum bodhu paarunga.,police,low,tg
+T091,"Sir/Madam, Perungudi la serious patient ku ambulance varala. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",health,high,tg
+T092,Petition: Porur area la night la kudikaaranga thollai pannraanga. idhu moonu naalaa nadakkudhu.,police,medium,tg
+T093,"Respected Sir/Madam, mosquito breeding is causing fever cases in Perungudi. This has been going on for three days.",health,medium,en
+T094,Petition: drunk men are creating nuisance at night at Adyar. This has been going on for three days.,police,medium,en
+T095,Petition: there is no doctor at the primary health centre at Porur. Children and elders are affected. Please act immediately.,health,high,en
+T096,Petition: chain snatching incidents are happening near the bus stop at Guindy. Children and elders are affected. Please act immediately.,police,high,en
+T097,"Sir/Madam, Anna Nagar la kambathula irundhu wire thongudhu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",electricity,high,tg
+T098,Petition: Anna Nagar area la theruvula sakkadai ongi odudhu. time irukkum bodhu paarunga.,sanitation,low,tg
+T099,மனு: கிண்டி - ஒரு வாரமாக குப்பை அள்ளப்படவில்லை. இது மூன்று நாட்களாக தொடர்கிறது.,sanitation,medium,ta
+T100,"Petition: Porur area la serious patient ku ambulance varala. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",health,high,tg
+T101,மனு: அண்ணா நகர் - மழைக்குப் பிறகு சாலை மிகவும் சேதமடைந்துள்ளது. இது மூன்று நாட்களாக தொடர்கிறது.,roads,medium,ta
+T102,மனு: தாம்பரம் - மின்கம்பத்திலிருந்து கம்பி தொங்குகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,electricity,high,ta
+T103,"Sir/Madam, Guindy la road la open manhole irukku, vandi ku aabathu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg
+T104,"மதிப்பிற்குரிய ஐயா, பெருங்குடி பகுதியில் குழாய் தண்ணீர் அசுத்தமாக துர்நாற்றம் வீசுகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",water,high,ta
+T105,மனு: போரூர் - குழாய் உடைந்து சாலையில் தண்ணீர் வீணாகிறது. இது மூன்று நாட்களாக தொடர்கிறது.,water,medium,ta
+T106,மனு: கிண்டி - தெரு விளக்கு எரியவில்லை. இது மூன்று நாட்களாக தொடர்கிறது.,electricity,medium,ta
+T107,Petition: the pipeline burst and water is wasting on the road at Anna Nagar. Kindly look into this when possible.,water,low,en
+T108,"Respected Sir/Madam, an open manhole on the road is dangerous for vehicles in Anna Nagar. Children and elders are affected. Please act immediately.",roads,high,en
+T109,"Respected Sir/Madam, there is a big pothole on the main road in Tambaram. Kindly look into this when possible.",roads,low,en
+T110,Petition: the road is badly damaged after the rain at Porur. Kindly look into this when possible.,roads,low,en
+T111,"மதிப்பிற்குரிய ஐயா, வேளச்சேரி பகுதியில் இரவில் குடிகாரர்கள் தொல்லை கொடுக்கின்றனர். குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",police,high,ta
+T112,"Petition: Chromepet area la adikkadi current cut aaguthu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",electricity,high,tg
+T113,"Respected Sir/Madam, dead animals are lying on the road and spreading a smell in Porur. Children and elders are affected. Please act immediately.",sanitation,high,en
+T114,"Petition: Anna Nagar area la night la kudikaaranga thollai pannraanga. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",police,high,tg
+T115,"மதிப்பிற்குரிய ஐயா, அடையாறு பகுதியில் கொசு பெருக்கத்தால் காய்ச்சல் பரவுகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",health,high,ta
+T116,Petition: the drainage is overflowing on the street at Adyar. This has been going on for three days.,sanitation,medium,en
+T117,மனு: குரோம்பேட்டை - பேருந்து நிறுத்தம் அருகே செயின் பறிப்பு சம்பவங்கள் நடக்கின்றன. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,police,high,ta
+T118,"Sir/Madam, Adyar la theruvula sakkadai ongi odudhu. idhu moonu naalaa nadakkudhu.",sanitation,medium,tg
+T119,"Petition: Perungudi area la pipe udanju road la thanni veenaaguthu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",water,high,tg
+T120,Petition: Tambaram area la adikkadi current cut aaguthu. idhu moonu naalaa nadakkudhu.,electricity,medium,tg
+T121,மனு: குரோம்பேட்டை - மழைக்குப் பிறகு சாலை மிகவும் சேதமடைந்துள்ளது. இது மூன்று நாட்களாக தொடர்கிறது.,roads,medium,ta
+T122,"Sir/Madam, Velachery la PHC la doctor illa. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",health,high,tg
+T123,Petition: Porur area la night la kudikaaranga thollai pannraanga. time irukkum bodhu paarunga.,police,low,tg
+T124,"Sir/Madam, Anna Nagar la vandi illegal ah park panni street block aagudhu. idhu moonu naalaa nadakkudhu.",police,medium,tg
+T125,மனு: போரூர் - அடிக்கடி மின்வெட்டு ஏற்படுகிறது. வசதிப்படி கவனிக்கவும்.,electricity,low,ta
+T126,மனு: அடையாறு - வாகனங்கள் சட்டவிரோதமாக நிறுத்தப்பட்டு தெருவை அடைக்கின்றன. இது மூன்று நாட்களாக தொடர்கிறது.,police,medium,ta
+T127,மனு: பெருங்குடி - வாகனங்கள் சட்டவிரோதமாக நிறுத்தப்பட்டு தெருவை அடைக்கின்றன. இது மூன்று நாட்களாக தொடர்கிறது.,police,medium,ta
+T128,Petition: the street light is not working at Porur. Children and elders are affected. Please act immediately.,electricity,high,en
+T129,"Sir/Madam, Tambaram la tap thanni asingama smell adikkudhu. time irukkum bodhu paarunga.",water,low,tg
+T130,"Sir/Madam, Chromepet la road la open manhole irukku, vandi ku aabathu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg
+T131,Petition: the road is badly damaged after the rain at Tambaram. This has been going on for three days.,roads,medium,en
+T132,"Sir/Madam, Chromepet la tap thanni asingama smell adikkudhu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",water,high,tg
+T133,மனு: தாம்பரம் - குழாய் தண்ணீர் அசுத்தமாக துர்நாற்றம் வீசுகிறது. வசதிப்படி கவனிக்கவும்.,water,low,ta
+T134,Petition: Perungudi area la kudineer supply illa. idhu moonu naalaa nadakkudhu.,water,medium,tg
+T135,Petition: the drainage is overflowing on the street at Chromepet. Children and elders are affected. Please act immediately.,sanitation,high,en
+T136,"மதிப்பிற்குரிய ஐயா, வேளச்சேரி பகுதியில் குடிநீர் விநியோகம் இல்லை. இது மூன்று நாட்களாக தொடர்கிறது.",water,medium,ta
+T137,"Sir/Madam, Velachery la main road la periya pallam irukku. idhu moonu naalaa nadakkudhu.",roads,medium,tg
+T138,மனு: போரூர் - குழாய் தண்ணீர் அசுத்தமாக துர்நாற்றம் வீசுகிறது. வசதிப்படி கவனிக்கவும்.,water,low,ta
+T139,மனு: கிண்டி - தெருவில் சாக்கடை நிரம்பி வழிகிறது. வசதிப்படி கவனிக்கவும்.,sanitation,low,ta
+T140,"Respected Sir/Madam, the ambulance did not arrive for a critical patient in Velachery. Children and elders are affected. Please act immediately.",health,high,en
+T141,"மதிப்பிற்குரிய ஐயா, வேளச்சேரி பகுதியில் பேருந்து நிறுத்தம் அருகே செயின் பறிப்பு சம்பவங்கள் நடக்கின்றன. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",police,high,ta
+T142,"Sir/Madam, Tambaram la main road la periya pallam irukku. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg
+T143,"Sir/Madam, Chromepet la theruvula sakkadai ongi odudhu. idhu moonu naalaa nadakkudhu.",sanitation,medium,tg
+T144,"மதிப்பிற்குரிய ஐயா, பெருங்குடி பகுதியில் மழைக்குப் பிறகு சாலை மிகவும் சேதமடைந்துள்ளது. வசதிப்படி கவனிக்கவும்.",roads,low,ta
+T145,மனு: போரூர் - பேருந்து நிறுத்தம் அருகே செயின் பறிப்பு சம்பவங்கள் நடக்கின்றன. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,police,high,ta
+T146,Petition: the tap water is dirty and smells bad at Tambaram. Kindly look into this when possible.,water,low,en
+T147,Petition: there is a big pothole on the main road at Chromepet. Children and elders are affected. Please act immediately.,roads,high,en
+T148,Petition: Chromepet area la oru vaaramaa kuppai edukkala. time irukkum bodhu paarunga.,sanitation,low,tg
+T149,"Sir/Madam, Perungudi la kambathula irundhu wire thongudhu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",electricity,high,tg
+T150,மனு: அடையாறு - ஆரம்ப சுகாதார நிலையத்தில் மருத்துவர் இல்லை. வசதிப்படி கவனிக்கவும்.,health,low,ta
+T151,Petition: there is no drinking water supply at Anna Nagar. Kindly look into this when possible.,water,low,en
+T152,Petition: there is no doctor at the primary health centre at Perungudi. This has been going on for three days.,health,medium,en
+T153,"மதிப்பிற்குரிய ஐயா, பெருங்குடி பகுதியில் சாலையில் திறந்த மேன்ஹோல் வாகனங்களுக்கு ஆபத்தாக உள்ளது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",roads,high,ta
+T154,"மதிப்பிற்குரிய ஐயா, அடையாறு பகுதியில் தெருவில் சாக்கடை நிரம்பி வழிகிறது. இது மூன்று நாட்களாக தொடர்கிறது.",sanitation,medium,ta
+T155,மனு: பெருங்குடி - மழைக்குப் பிறகு சாலை மிகவும் சேதமடைந்துள்ளது. வசதிப்படி கவனிக்கவும்.,roads,low,ta
+T156,"Sir/Madam, Perungudi la night la kudikaaranga thollai pannraanga. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",police,high,tg
+T157,"மதிப்பிற்குரிய ஐயா, கிண்டி பகுதியில் தெரு விளக்கு எரியவில்லை. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",electricity,high,ta
+T158,"Sir/Madam, Anna Nagar la vandi illegal ah park panni street block aagudhu. idhu moonu naalaa nadakkudhu.",police,medium,tg
+T159,"Sir/Madam, Perungudi la kosu athigam, kaichal paravudhu. idhu moonu naalaa nadakkudhu.",health,medium,tg
+T160,"Petition: Chromepet area la mazhaikku apram road romba mosama irukku. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg
+T161,"Respected Sir/Madam, drunk men are creating nuisance at night in Porur. Children and elders are affected. Please act immediately.",police,high,en
+T162,"Respected Sir/Madam, an electric wire is hanging from the pole in Guindy. Children and elders are affected. Please act immediately.",electricity,high,en
+T163,"Petition: Tambaram area la main road la periya pallam irukku. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg
+T164,Petition: Chromepet area la night la kudikaaranga thollai pannraanga. time irukkum bodhu paarunga.,police,low,tg
+T165,Petition: the drainage is overflowing on the street at Tambaram. This has been going on for three days.,sanitation,medium,en
+T166,"Sir/Madam, Tambaram la road la open manhole irukku, vandi ku aabathu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg
+T167,"மதிப்பிற்குரிய ஐயா, குரோம்பேட்டை பகுதியில் தெரு விளக்கு எரியவில்லை. வசதிப்படி கவனிக்கவும்.",electricity,low,ta
+T168,"மதிப்பிற்குரிய ஐயா, பெருங்குடி பகுதியில் மின்கம்பத்திலிருந்து கம்பி தொங்குகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",electricity,high,ta
+T169,"Petition: Adyar area la setha vilangu road la kedakku, smell adikkudhu. idhu moonu naalaa nadakkudhu.",sanitation,medium,tg
+T170,Petition: the drainage is overflowing on the street at Porur. Kindly look into this when possible.,sanitation,low,en
+T171,Petition: the road is badly damaged after the rain at Perungudi. This has been going on for three days.,roads,medium,en
+T172,"Respected Sir/Madam, dead animals are lying on the road and spreading a smell in Anna Nagar. This has been going on for three days.",sanitation,medium,en
+T173,"மதிப்பிற்குரிய ஐயா, பெருங்குடி பகுதியில் கவலைக்கிடமான நோயாளிக்கு ஆம்புலன்ஸ் வரவில்லை. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",health,high,ta
+T174,Petition: mosquito breeding is causing fever cases at Tambaram. Kindly look into this when possible.,health,low,en
+T175,Petition: chain snatching incidents are happening near the bus stop at Chromepet. Children and elders are affected. Please act immediately.,police,high,en
+T176,மனு: வேளச்சேரி - கவலைக்கிடமான நோயாளிக்கு ஆம்புலன்ஸ் வரவில்லை. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,health,high,ta
+T177,"மதிப்பிற்குரிய ஐயா, பெருங்குடி பகுதியில் வாகனங்கள் சட்டவிரோதமாக நிறுத்தப்பட்டு தெருவை அடைக்கின்றன. இது மூன்று நாட்களாக தொடர்கிறது.",police,medium,ta
+T178,"Respected Sir/Madam, there is no doctor at the primary health centre in Chromepet. Kindly look into this when possible.",health,low,en
+T179,மனு: வேளச்சேரி - பேருந்து நிறுத்தம் அருகே செயின் பறிப்பு சம்பவங்கள் நடக்கின்றன. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,police,high,ta
+T180,மனு: அண்ணா நகர் - சாலையில் திறந்த மேன்ஹோல் வாகனங்களுக்கு ஆபத்தாக உள்ளது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,roads,high,ta
+T181,"மதிப்பிற்குரிய ஐயா, கிண்டி பகுதியில் குழாய் உடைந்து சாலையில் தண்ணீர் வீணாகிறது. இது மூன்று நாட்களாக தொடர்கிறது.",water,medium,ta
+T182,"மதிப்பிற்குரிய ஐயா, தாம்பரம் பகுதியில் சாலையில் திறந்த மேன்ஹோல் வாகனங்களுக்கு ஆபத்தாக உள்ளது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",roads,high,ta
+T183,Petition: Porur area la main road la periya pallam irukku. idhu moonu naalaa nadakkudhu.,roads,medium,tg
+T184,Petition: there is no doctor at the primary health centre at Chromepet. This has been going on for three days.,health,medium,en
+T185,"Respected Sir/Madam, an electric wire is hanging from the pole in Chromepet. Children and elders are affected. Please act immediately.",electricity,high,en
+T186,மனு: குரோம்பேட்டை - குழாய் உடைந்து சாலையில் தண்ணீர் வீணாகிறது. வசதிப்படி கவனிக்கவும்.,water,low,ta
+T187,Petition: Porur area la night la kudikaaranga thollai pannraanga. idhu moonu naalaa nadakkudhu.,police,medium,tg
+T188,Petition: garbage has not been collected for a week at Adyar. This has been going on for three days.,sanitation,medium,en
+T189,Petition: drunk men are creating nuisance at night at Guindy. Kindly look into this when possible.,police,low,en
+T190,Petition: the tap water is dirty and smells bad at Perungudi. Kindly look into this when possible.,water,low,en
+T191,மனு: போரூர் - சாலையில் திறந்த மேன்ஹோல் வாகனங்களுக்கு ஆபத்தாக உள்ளது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,roads,high,ta
+T192,"Respected Sir/Madam, vehicles are parked illegally and block the street in Velachery. Kindly look into this when possible.",police,low,en
+T193,"Respected Sir/Madam, the street light is not working in Adyar. Kindly look into this when possible.",electricity,low,en
+T194,"மதிப்பிற்குரிய ஐயா, கிண்டி பகுதியில் குழாய் உடைந்து சாலையில் தண்ணீர் வீணாகிறது. வசதிப்படி கவனிக்கவும்.",water,low,ta
+T195,"Sir/Madam, Chromepet la main road la periya pallam irukku. idhu moonu naalaa nadakkudhu.",roads,medium,tg
+T196,"மதிப்பிற்குரிய ஐயா, அடையாறு பகுதியில் தெரு விளக்கு எரியவில்லை. வசதிப்படி கவனிக்கவும்.",electricity,low,ta
+T197,Petition: garbage has not been collected for a week at Guindy. Children and elders are affected. Please act immediately.,sanitation,high,en
+T198,Petition: the pipeline burst and water is wasting on the road at Velachery. This has been going on for three days.,water,medium,en
+T199,மனு: கிண்டி - மின்கம்பத்திலிருந்து கம்பி தொங்குகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,electricity,high,ta
+T200,Petition: the tap water is dirty and smells bad at Anna Nagar. This has been going on for three days.,water,medium,en
+T201,Petition: there is no doctor at the primary health centre at Perungudi. Kindly look into this when possible.,health,low,en
+T202,"Respected Sir/Madam, drunk men are creating nuisance at night in Anna Nagar. Children and elders are affected. Please act immediately.",police,high,en
+T203,"Respected Sir/Madam, the street light is not working in Porur. Children and elders are affected. Please act immediately.",electricity,high,en
+T204,"மதிப்பிற்குரிய ஐயா, கிண்டி பகுதியில் தெருவில் சாக்கடை நிரம்பி வழிகிறது. வசதிப்படி கவனிக்கவும்.",sanitation,low,ta
+T205,Petition: dead animals are lying on the road and spreading a smell at Guindy. This has been going on for three days.,sanitation,medium,en
+T206,மனு: பெருங்குடி - குழாய் தண்ணீர் அசுத்தமாக துர்நாற்றம் வீசுகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,water,high,ta
+T207,Petition: the road is badly damaged after the rain at Adyar. Kindly look into this when possible.,roads,low,en
+T208,மனு: வேளச்சேரி - குழாய் உடைந்து சாலையில் தண்ணீர் வீணாகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,water,high,ta
+T209,"Respected Sir/Madam, the tap water is dirty and smells bad in Anna Nagar. Kindly look into this when possible.",water,low,en
+T210,"Respected Sir/Madam, there are frequent power cuts in Porur. Kindly look into this when possible.",electricity,low,en
+T211,"Petition: Porur area la PHC la doctor illa. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",health,high,tg
+T212,"Respected Sir/Madam, an open manhole on the road is dangerous for vehicles in Tambaram. Children and elders are affected. Please act immediately.",roads,high,en
+T213,"Respected Sir/Madam, mosquito breeding is causing fever cases in Anna Nagar. Children and elders are affected. Please act immediately.",health,high,en
+T214,"Respected Sir/Madam, the pipeline burst and water is wasting on the road in Adyar. Kindly look into this when possible.",water,low,en
+T215,"Respected Sir/Madam, the road is badly damaged after the rain in Guindy. Children and elders are affected. Please act immediately.",roads,high,en
+T216,"Sir/Madam, Adyar la bus stop pakkathula chain snatching nadakkudhu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",police,high,tg
+T217,Petition: dead animals are lying on the road and spreading a smell at Anna Nagar. Kindly look into this when possible.,sanitation,low,en
+T218,Petition: dead animals are lying on the road and spreading a smell at Perungudi. Children and elders are affected. Please act immediately.,sanitation,high,en
+T219,"Respected Sir/Madam, dead animals are lying on the road and spreading a smell in Perungudi. This has been going on for three days.",sanitation,medium,en
+T220,"Sir/Madam, Velachery la pipe udanju road la thanni veenaaguthu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",water,high,tg
+T221,"Petition: Adyar area la kambathula irundhu wire thongudhu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",electricity,high,tg
+T222,"மதிப்பிற்குரிய ஐயா, கிண்டி பகுதியில் கவலைக்கிடமான நோயாளிக்கு ஆம்புலன்ஸ் வரவில்லை. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",health,high,ta
+T223,"Petition: Porur area la bus stop pakkathula chain snatching nadakkudhu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",police,high,tg
+T224,மனு: பெருங்குடி - ஒரு வாரமாக குப்பை அள்ளப்படவில்லை. இது மூன்று நாட்களாக தொடர்கிறது.,sanitation,medium,ta
+T225,Petition: dead animals are lying on the road and spreading a smell at Guindy. This has been going on for three days.,sanitation,medium,en
+T226,"மதிப்பிற்குரிய ஐயா, பெருங்குடி பகுதியில் இரவில் குடிகாரர்கள் தொல்லை கொடுக்கின்றனர். குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",police,high,ta
+T227,Petition: there is no drinking water supply at Velachery. This has been going on for three days.,water,medium,en
+T228,"Respected Sir/Madam, an open manhole on the road is dangerous for vehicles in Adyar. Children and elders are affected. Please act immediately.",roads,high,en
+T229,மனு: அண்ணா நகர் - தெருவில் சாக்கடை நிரம்பி வழிகிறது. வசதிப்படி கவனிக்கவும்.,sanitation,low,ta
+T230,"மதிப்பிற்குரிய ஐயா, போரூர் பகுதியில் கொசு பெருக்கத்தால் காய்ச்சல் பரவுகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",health,high,ta
+T231,Petition: drunk men are creating nuisance at night at Adyar. Children and elders are affected. Please act immediately.,police,high,en
+T232,"Sir/Madam, Guindy la pipe udanju road la thanni veenaaguthu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",water,high,tg
+T233,மனு: தாம்பரம் - கவலைக்கிடமான நோயாளிக்கு ஆம்புலன்ஸ் வரவில்லை. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,health,high,ta
+T234,"மதிப்பிற்குரிய ஐயா, அண்ணா நகர் பகுதியில் இரவில் குடிகாரர்கள் தொல்லை கொடுக்கின்றனர். இது மூன்று நாட்களாக தொடர்கிறது.",police,medium,ta
+T235,"மதிப்பிற்குரிய ஐயா, தாம்பரம் பகுதியில் சாலையில் திறந்த மேன்ஹோல் வாகனங்களுக்கு ஆபத்தாக உள்ளது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",roads,high,ta
+T236,"Petition: Guindy area la tap thanni asingama smell adikkudhu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",water,high,tg
+T237,Petition: the drainage is overflowing on the street at Chromepet. This has been going on for three days.,sanitation,medium,en
+T238,"Respected Sir/Madam, the ambulance did not arrive for a critical patient in Tambaram. Children and elders are affected. Please act immediately.",health,high,en
+T239,Petition: there is no doctor at the primary health centre at Perungudi. This has been going on for three days.,health,medium,en
+T240,"Sir/Madam, Chromepet la setha vilangu road la kedakku, smell adikkudhu. idhu moonu naalaa nadakkudhu.",sanitation,medium,tg
+T241,மனு: வேளச்சேரி - ஆரம்ப சுகாதார நிலையத்தில் மருத்துவர் இல்லை. இது மூன்று நாட்களாக தொடர்கிறது.,health,medium,ta
+T242,"Sir/Madam, Chromepet la vandi illegal ah park panni street block aagudhu. idhu moonu naalaa nadakkudhu.",police,medium,tg
+T243,"Sir/Madam, Anna Nagar la mazhaikku apram road romba mosama irukku. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg
+T244,Petition: there are frequent power cuts at Chromepet. This has been going on for three days.,electricity,medium,en
+T245,"Sir/Madam, Guindy la kudineer supply illa. time irukkum bodhu paarunga.",water,low,tg
+T246,Petition: Porur area la mazhaikku apram road romba mosama irukku. time irukkum bodhu paarunga.,roads,low,tg
+T247,Petition: the pipeline burst and water is wasting on the road at Anna Nagar. This has been going on for three days.,water,medium,en
+T248,Petition: Guindy area la pipe udanju road la thanni veenaaguthu. idhu moonu naalaa nadakkudhu.,water,medium,tg
+T249,"மதிப்பிற்குரிய ஐயா, அடையாறு பகுதியில் அடிக்கடி மின்வெட்டு ஏற்படுகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",electricity,high,ta
+T250,"மதிப்பிற்குரிய ஐயா, கிண்டி பகுதியில் கொசு பெருக்கத்தால் காய்ச்சல் பரவுகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",health,high,ta
+T251,Petition: Velachery area la mazhaikku apram road romba mosama irukku. idhu moonu naalaa nadakkudhu.,roads,medium,tg
+T252,"மதிப்பிற்குரிய ஐயா, அடையாறு பகுதியில் மின்கம்பத்திலிருந்து கம்பி தொங்குகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",electricity,high,ta
+T253,Petition: the tap water is dirty and smells bad at Porur. Kindly look into this when possible.,water,low,en
+T254,"Respected Sir/Madam, an electric wire is hanging from the pole in Velachery. Children and elders are affected. Please act immediately.",electricity,high,en
+T255,"Respected Sir/Madam, there are frequent power cuts in Tambaram. Kindly look into this when possible.",electricity,low,en
+T256,"Petition: Perungudi area la road la open manhole irukku, vandi ku aabathu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg
+T257,Petition: drunk men are creating nuisance at night at Velachery. This has been going on for three days.,police,medium,en
+T258,மனு: அண்ணா நகர் - இறந்த விலங்குகள் சாலையில் கிடந்து துர்நாற்றம் வீசுகிறது. இது மூன்று நாட்களாக தொடர்கிறது.,sanitation,medium,ta
+T259,"மதிப்பிற்குரிய ஐயா, பெருங்குடி பகுதியில் ஆரம்ப சுகாதார நிலையத்தில் மருத்துவர் இல்லை. இது மூன்று நாட்களாக தொடர்கிறது.",health,medium,ta
+T260,மனு: வேளச்சேரி - குழாய் உடைந்து சாலையில் தண்ணீர் வீணாகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,water,high,ta
+T261,"Petition: Anna Nagar area la setha vilangu road la kedakku, smell adikkudhu. time irukkum bodhu paarunga.",sanitation,low,tg
+T262,"Respected Sir/Madam, the ambulance did not arrive for a critical patient in Perungudi. Children and elders are affected. Please act immediately.",health,high,en
+T263,"Respected Sir/Madam, the pipeline burst and water is wasting on the road in Velachery. This has been going on for three days.",water,medium,en
+T264,Petition: Tambaram area la kudineer supply illa. idhu moonu naalaa nadakkudhu.,water,medium,tg
+T265,"மதிப்பிற்குரிய ஐயா, அடையாறு பகுதியில் தெரு விளக்கு எரியவில்லை. இது மூன்று நாட்களாக தொடர்கிறது.",electricity,medium,ta
+T266,"மதிப்பிற்குரிய ஐயா, அடையாறு பகுதியில் வாகனங்கள் சட்டவிரோதமாக நிறுத்தப்பட்டு தெருவை அடைக்கின்றன. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",police,high,ta
+T267,"மதிப்பிற்குரிய ஐயா, குரோம்பேட்டை பகுதியில் கவலைக்கிடமான நோயாளிக்கு ஆம்புலன்ஸ் வரவில்லை. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",health,high,ta
+T268,Petition: Tambaram area la adikkadi current cut aaguthu. time irukkum bodhu paarunga.,electricity,low,tg
+T269,மனு: வேளச்சேரி - மின்கம்பத்திலிருந்து கம்பி தொங்குகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,electricity,high,ta
+T270,மனு: வேளச்சேரி - கொசு பெருக்கத்தால் காய்ச்சல் பரவுகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,health,high,ta
+T271,"Respected Sir/Madam, mosquito breeding is causing fever cases in Chromepet. This has been going on for three days.",health,medium,en
+T272,"Sir/Madam, Porur la mazhaikku apram road romba mosama irukku. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg
+T273,மனு: அண்ணா நகர் - பிரதான சாலையில் பெரிய குழி உள்ளது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,roads,high,ta
+T274,"Sir/Madam, Tambaram la PHC la doctor illa. idhu moonu naalaa nadakkudhu.",health,medium,tg
+T275,"Sir/Madam, Perungudi la road la open manhole irukku, vandi ku aabathu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg
+T276,Petition: the drainage is overflowing on the street at Chromepet. This has been going on for three days.,sanitation,medium,en
+T277,"Respected Sir/Madam, an open manhole on the road is dangerous for vehicles in Perungudi. Children and elders are affected. Please act immediately.",roads,high,en
+T278,"Petition: Perungudi area la kambathula irundhu wire thongudhu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",electricity,high,tg
+T279,"Sir/Madam, Tambaram la setha vilangu road la kedakku, smell adikkudhu. idhu moonu naalaa nadakkudhu.",sanitation,medium,tg
+T280,மனு: பெருங்குடி - ஆரம்ப சுகாதார நிலையத்தில் மருத்துவர் இல்லை. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,health,high,ta
+T281,"Sir/Madam, Chromepet la PHC la doctor illa. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",health,high,tg
+T282,Petition: Tambaram area la mazhaikku apram road romba mosama irukku. time irukkum bodhu paarunga.,roads,low,tg
+T283,Petition: Anna Nagar area la kudineer supply illa. idhu moonu naalaa nadakkudhu.,water,medium,tg
+T284,Petition: Porur area la pipe udanju road la thanni veenaaguthu. idhu moonu naalaa nadakkudhu.,water,medium,tg
+T285,"Respected Sir/Madam, the pipeline burst and water is wasting on the road in Adyar. Children and elders are affected. Please act immediately.",water,high,en
+T286,"மதிப்பிற்குரிய ஐயா, தாம்பரம் பகுதியில் வாகனங்கள் சட்டவிரோதமாக நிறுத்தப்பட்டு தெருவை அடைக்கின்றன. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",police,high,ta
+T287,Petition: the street light is not working at Perungudi. Kindly look into this when possible.,electricity,low,en
+T288,"Respected Sir/Madam, there is no doctor at the primary health centre in Chromepet. Children and elders are affected. Please act immediately.",health,high,en
+T289,"Sir/Madam, Guindy la road la open manhole irukku, vandi ku aabathu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",roads,high,tg
+T290,"மதிப்பிற்குரிய ஐயா, அண்ணா நகர் பகுதியில் அடிக்கடி மின்வெட்டு ஏற்படுகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.",electricity,high,ta
+T291,"Sir/Madam, Velachery la setha vilangu road la kedakku, smell adikkudhu. idhu moonu naalaa nadakkudhu.",sanitation,medium,tg
+T292,"Sir/Madam, Porur la setha vilangu road la kedakku, smell adikkudhu. kuzhandhaigal, periyavanga paadhikkapadraanga. udane action edunga.",sanitation,high,tg
+T293,"Respected Sir/Madam, the street light is not working in Adyar. Kindly look into this when possible.",electricity,low,en
+T294,Petition: mosquito breeding is causing fever cases at Velachery. Kindly look into this when possible.,health,low,en
+T295,Petition: Anna Nagar area la tap thanni asingama smell adikkudhu. time irukkum bodhu paarunga.,water,low,tg
+T296,"மதிப்பிற்குரிய ஐயா, குரோம்பேட்டை பகுதியில் ஒரு வாரமாக குப்பை அள்ளப்படவில்லை. இது மூன்று நாட்களாக தொடர்கிறது.",sanitation,medium,ta
+T297,மனு: வேளச்சேரி - அடிக்கடி மின்வெட்டு ஏற்படுகிறது. குழந்தைகளும் முதியவர்களும் பாதிக்கப்படுகின்றனர். உடனடி நடவடிக்கை தேவை.,electricity,high,ta
+T298,"மதிப்பிற்குரிய ஐயா, அடையாறு பகுதியில் பிரதான சாலையில் பெரிய குழி உள்ளது. வசதிப்படி கவனிக்கவும்.",roads,low,ta
+T299,"Sir/Madam, Tambaram la night la kudikaaranga thollai pannraanga. time irukkum bodhu paarunga.",police,low,tg
